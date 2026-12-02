@@ -7,21 +7,35 @@
   <link rel="stylesheet" href="style.css">
   <style>
     .welcome {
-      background-image: url("images/hotel-front.jpg");
-      background-repeat: no-repeat;
-      background-position: center center;
-      background-color: #222831;
+      background-image: url("./images/building_hotel.jpg");
+      background-repeat: repeat-x;
+      background-position: center ;
+      background-color: #222831; 
       padding: 10% ;
+      padding-top: 10%;
       text-align: center;
+      
     }
+    .welcome2{
+    background-color: #222831;
+    border-top: 4px solid #FFD369;
+    width: 80%;
+    margin: 0 auto;
+    padding: 25px ;
 
-    .welcome h2 {
+    }
+    
+    
+
+      .welcome h2 {
       color: #FFD369;
     }
 
     .welcome p {
       color: #EEEEEE;
-    }
+    }   
+
+    
   </style>
 </head>
 <body>
@@ -44,9 +58,12 @@
   </nav>
 
   <div class="welcome">
-    <h2>Welcome to Golden Palm Hotel</h2>
-    <p>Your perfect stay in the heart of the city</p>
+      <div class="welcome2">
+        <h2>Welcome to Golden Palm Hotel</h2>
+        <p>Your perfect stay in the heart of the city</p> 
+     </div>
   </div>
+  
 
   <div class="content">
     <h2>Who We Are</h2>
@@ -70,8 +87,11 @@
     <hr>
 
     <h2>Our Rooms</h2>
-    <figure>
-      <img src="images/deluxe-room.jpeg" alt="Deluxe room with a king bed" class="photo">
+    <figure class="hotel_room">
+      <img src="images/hotel_room.jpg" alt="Deluxe room with a king bed"  width="300" >
+      <img src="images/hotel_room2.jpg" alt="Deluxe room with a king bed" width="300">
+      <img src="images/deluxe-room.jpeg" alt="Deluxe room with a king bed" width="300" height="200">
+      <img src="images/hotel_room3.jpg" alt="Deluxe room with a king bed" width="300" height="200">
       <figcaption>Deluxe Room - starting from $120 per night</figcaption>
     </figure>
 
