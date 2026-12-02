@@ -136,10 +136,6 @@ td {
   text-align: center;
 }
 
-tr:hover {
-  background-color: #FFD369;
-}
-
 /* forms */
 fieldset {
   border: 1px solid #393E46;
