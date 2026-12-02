@@ -15,10 +15,12 @@ body {
 h1, h2, h3 {
   color: #393E46;
   margin-bottom: 10px;
+  font-family:cursive
 }
 
 p {
   margin-bottom: 10px;
+  font-style:italic;
 }
 
 hr {
