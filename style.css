@@ -1,0 +1,173 @@
+/* Golden Palm Hotel - main style sheet */
+/* Colors: #222831  #393E46  #FFD369  #EEEEEE */
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222831;
+  background-color: #EEEEEE;
+}
+
+h1, h2, h3 {
+  color: #393E46;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+hr {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* top area */
+#top {
+  background-color: #222831;
+  text-align: center;
+  padding: 20px 5%;
+}
+
+#top h1 {
+  color: #FFD369;
+}
+
+#top p {
+  color: #EEEEEE;
+  margin-bottom: 0;
+}
+
+/* navigation menu */
+.menu {
+  background-color: #393E46;
+  text-align: center;
+  padding: 10px 2%;
+  color: #FFD369;
+}
+
+.menu a:link, .menu a:visited {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #FFD369;
+}
+
+/* main content */
+.content {
+  width: 90%;
+  margin: 20px 5%;
+}
+
+.content ul, .content ol {
+  margin-left: 30px;
+  margin-bottom: 10px;
+}
+
+.content a:link, .content a:visited {
+  color: #393E46;
+  font-weight: bold;
+}
+
+.content a:hover {
+  color: #222831;
+  background-color: #FFD369;
+}
+
+.box {
+  border-left: 5px solid #FFD369;
+  background-color: white;
+  padding: 10px ;
+  margin-bottom: 15px;
+}
+
+.photo {
+  width: 100%;
+}
+
+figcaption {
+  text-align: center;
+  color: #393E46;
+  padding: 5px;
+}
+
+/* buttons made from links */
+a.button:link, a.button:visited {
+  background-color: #FFD369;
+  color: #222831;
+  text-decoration: none;
+  padding: 10px 20px;
+}
+
+a.button:hover {
+  background-color: #222831;
+  color: #FFD369;
+}
+
+/* tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+caption {
+  font-weight: bold;
+  padding: 8px;
+}
+
+th {
+  background-color: #393E46;
+  color: white;
+  padding: 8px;
+}
+
+td {
+  padding: 8px;
+  border: 1px solid #393E46;
+  text-align: center;
+}
+
+tr:hover {
+  background-color: #FFD369;
+}
+
+/* forms */
+fieldset {
+  border: 1px solid #393E46;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+legend {
+  color: #393E46;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  padding: 5px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+.wide {
+  width: 95%;
+}
+
+/* bottom area */
+#footer {
+  background-color: #222831;
+  color: white;
+  text-align: center;
+  padding: 15px 5%;
+}
+
+#footer a:link, #footer a:visited {
+  color: #FFD369;
+}

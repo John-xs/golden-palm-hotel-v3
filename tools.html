@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Palm Hotel - Booking and Tools</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .question {
+      border-left: 4px solid #393E46;
+      padding-left: 10px;
+      margin-bottom: 10px;
+    }
+
+    .submit-btn {
+      background-color: #FFD369;
+      color: #222831;
+      padding: 8px 20px;
+      border: 1px solid #FFD369;
+    }
+
+    .submit-btn:hover {
+      background-color: #222831;
+      color: #FFD369;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="top">
+    <h1>Golden Palm Hotel</h1>
+    <p>Comfort, Elegance and Real Hospitality</p>
+  </div>
+
+  <nav>
+    <div class="menu">
+      <a href="index.html">Home</a> |
+      <a href="about.html">About Us</a> |
+      <a href="services.html">Services</a> |
+      <a href="resources.html">Resource Hub</a> |
+      <a href="tools.html">Booking &amp; Tools</a> |
+      <a href="testimonials.html">Testimonials</a> |
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="content">
+    <h2>Interactive Tools &amp; Activities</h2>
+    <p>Use the tools below to check our prices, book a room and find the room that suits you best.</p>
+
+    <h2>Room Price Guide</h2>
+    <table>
+      <caption>Prices per night (move your mouse over a row)</caption>
+      <tr>
+        <th>Room Type</th>
+        <th>Guests</th>
+        <th>Weekday</th>
+        <th>Weekend</th>
+      </tr>
+      <tr>
+        <td>Standard Room</td>
+        <td>1 - 2</td>
+        <td>$80</td>
+        <td>$95</td>
+      </tr>
+      <tr>
+        <td>Deluxe Room</td>
+        <td>2</td>
+        <td>$120</td>
+        <td>$140</td>
+      </tr>
+      <tr>
+        <td>Family Suite</td>
+        <td>4</td>
+        <td>$200</td>
+        <td>$230</td>
+      </tr>
+      <tr>
+        <td colspan="4">Breakfast is included in all prices.</td>
+      </tr>
+    </table>
+
+    <hr>
+
+    <h2 id="booking">Room Booking Form</h2>
+    <form action="tools.html" method="get">
+      <fieldset>
+        <legend>Guest Information</legend>
+        Full Name:<br>
+        <input type="text" name="fullname" class="wide" required><br>
+        Email:<br>
+        <input type="text" name="email" class="wide" required><br>
+        Nationality:<br>
+        <input type="text" name="country" list="countries" class="wide">
+        <datalist id="countries">
+          <option value="Turkey">
+          <option value="Jordan">
+          <option value="Germany">
+          <option value="United Kingdom">
+          <option value="Saudi Arabia">
+        </datalist>
+      </fieldset>
+
+      <fieldset>
+        <legend>Stay Details</legend>
+        Check-in date:<br>
+        <input type="date" name="checkin" required><br>
+        Check-out date:<br>
+        <input type="date" name="checkout" required><br>
+        Number of guests:<br>
+        <input type="number" name="guests" min="1" max="6" value="1"><br>
+        Room type:<br>
+        <select name="room">
+          <option value="standard">Standard Room</option>
+          <option value="deluxe" selected>Deluxe Room</option>
+          <option value="suite">Family Suite</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Extra Services</legend>
+        <input type="checkbox" name="extra" value="breakfast" checked> Breakfast<br>
+        <input type="checkbox" name="extra" value="transfer"> Airport Transfer<br>
+        <input type="checkbox" name="extra" value="spa"> Spa Session<br>
+        Special requests:<br>
+        <textarea name="requests" rows="4" class="wide"></textarea>
+      </fieldset>
+
+      <input type="submit" value="Send Booking Request" class="submit-btn">
+      <input type="reset" value="Clear Form">
+    </form>
+
+    <hr>
+
+    <h2 id="quiz">Quiz: Which Room Is Right for You?</h2>
+    <p>Answer the questions and use the guide at the bottom to find your perfect room.</p>
+
+    <form action="tools.html" method="get">
+      <div class="question">
+        <p><strong>1. Who are you travelling with?</strong></p>
+        <input type="radio" name="q1" value="a"> A) Alone<br>
+        <input type="radio" name="q1" value="b"> B) With my partner<br>
+        <input type="radio" name="q1" value="c"> C) With my family
+      </div>
+
+      <div class="question">
+        <p><strong>2. What is the main reason for your trip?</strong></p>
+        <input type="radio" name="q2" value="a"> A) Business<br>
+        <input type="radio" name="q2" value="b"> B) Holiday<br>
+        <input type="radio" name="q2" value="c"> C) Family visit
+      </div>
+
+      <div class="question">
+        <p><strong>3. What is your budget per night?</strong></p>
+        <input type="radio" name="q3" value="a"> A) Less than $100<br>
+        <input type="radio" name="q3" value="b"> B) $100 - $150<br>
+        <input type="radio" name="q3" value="c"> C) More than $150
+      </div>
+
+      <input type="reset" value="Start Again">
+    </form>
+
+    <div class="box">
+      <h3>Your Result</h3>
+      <ul>
+        <li>Mostly <strong>A</strong> answers: <em>Standard Room</em></li>
+        <li>Mostly <strong>B</strong> answers: <em>Deluxe Room</em></li>
+        <li>Mostly <strong>C</strong> answers: <em>Family Suite</em></li>
+      </ul>
+      <p><a href="#booking">Go to the booking form</a></p>
+    </div>
+  </div>
+
+  <div id="footer">
+    <p>&copy; 2026 Golden Palm Hotel. All rights reserved.</p>
+    <p><a href="contact.html">Contact Us</a> | <a href="services.html">Our Services</a></p>
+  </div>
+
+</body>
+</html>
