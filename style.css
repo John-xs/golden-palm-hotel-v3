@@ -155,9 +155,9 @@ input, select, textarea {
   margin-bottom: 10px;
 }
 
-.wide {
+ .wide {
   width: 95%;
-}
+} 
 
 /* bottom area */
 #footer {
@@ -169,4 +169,12 @@ input, select, textarea {
 
 #footer a:link, #footer a:visited {
   color: #FFD369;
+}
+
+
+.card{
+  border-left: 5px solid #FFD369;
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 15px;
 }
